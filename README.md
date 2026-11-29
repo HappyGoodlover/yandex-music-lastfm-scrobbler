@@ -1,4 +1,4 @@
-# Last FM Scrobbler for Windows — исправленная сборка
+# Last FM Scrobbler for Windows
 
 Неофициальная сборка оригинального приложения
 [HelpMeImInHell/lastfm-scrobbler](https://github.com/HelpMeImInHell/lastfm-scrobbler)
