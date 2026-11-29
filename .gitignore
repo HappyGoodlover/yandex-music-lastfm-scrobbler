@@ -1,0 +1,8 @@
+# Release build artifacts
+release/*.zip
+release/*.exe
+release/SHA256SUMS.txt
+
+# Local tooling
+__pycache__/
+*.pyc
