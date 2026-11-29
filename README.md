@@ -1,8 +1,14 @@
 # Last FM Scrobbler for Windows — исправленная сборка
 
 Неофициальная сборка оригинального приложения
-[HelpMeImInHell/lastfm-scrobbler](https://github.com/HelpMeImInHell/lastfm-scrobbler),
-в которой исправлена ошибка, возникавшая при смене раскладки клавиатуры.
+[HelpMeImInHell/lastfm-scrobbler](https://github.com/HelpMeImInHell/lastfm-scrobbler)
+для Windows. Предназначена для скробблинга прослушивания из
+**Яндекс Музыки** (standalone-приложение) в Last.fm — после того как Яндекс
+отключил встроенную интеграцию в конце 2024 года. Работает и с другими
+плеерами, поддерживающими Windows GSMTC.
+
+В этой сборке исправлена ошибка, возникавшая при смене раскладки
+клавиатуры.
 
 **Скачать:** [Releases → v1.0.1-invariant-fix](https://github.com/HappyGoodlover/lastfm-scrobbler-fixed/releases/tag/v1.0.1-invariant-fix)
 
@@ -123,7 +129,8 @@ Last.fm может быть недоступен из России. Прилож
 
 Unofficial fixed build of
 [lastfm-scrobbler](https://github.com/HelpMeImInHell/lastfm-scrobbler) v1.0.1
-for Windows. The official self-contained build crashes with
+for Windows, made for scrobbling Yandex Music playback to Last.fm. The
+official self-contained build crashes with
 `CultureNotFoundException` (1033) when the keyboard input language changes,
 because it is published with `InvariantGlobalization=true`. This build flips
 the embedded runtimeconfig value to `false`; the file size is unchanged and
