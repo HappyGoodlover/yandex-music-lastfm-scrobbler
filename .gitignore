@@ -2,6 +2,7 @@
 release/*.zip
 release/*.exe
 release/SHA256SUMS.txt
+release/staging/
 
 # Local tooling
 __pycache__/
