@@ -1,16 +1,17 @@
 # Last FM Scrobbler for Windows
 
-Неофициальная сборка оригинального приложения
-[HelpMeImInHell/lastfm-scrobbler](https://github.com/HelpMeImInHell/lastfm-scrobbler)
-для Windows. Предназначена для скробблинга прослушивания из
+Скробблер для Windows, который отправляет прослушивание из
 **Яндекс Музыки** (standalone-приложение) в Last.fm — после того как Яндекс
 отключил встроенную интеграцию в конце 2024 года. Работает и с другими
 плеерами, поддерживающими Windows GSMTC.
 
-В этой сборке исправлена ошибка, возникавшая при смене раскладки
-клавиатуры.
+Основан на оригинальном приложении
+[HelpMeImInHell/lastfm-scrobbler](https://github.com/HelpMeImInHell/lastfm-scrobbler)
+(MIT, автор Victor K.). В отличие от официальной self-contained сборки,
+здесь отключён режим `InvariantGlobalization`, из-за которого приложение
+падало при смене раскладки клавиатуры.
 
-**Скачать:** [Releases → v1.0.1-invariant-fix](https://github.com/HappyGoodlover/lastfm-scrobbler-fixed/releases/tag/v1.0.1-invariant-fix)
+**Скачать:** [Releases](https://github.com/HappyGoodlover/lastfm-scrobbler-fixed/releases/latest)
 
 ![Last FM Scrobbler](docs/screenshot.png)
 
@@ -32,7 +33,7 @@ https://aka.ms/GlobalizationInvariantMode for more information.
 WinForms при смене языка ввода запрашивает культуру `en-US` (1033), а в
 invariant-режиме доступна только инвариантная культура.
 
-## Что исправлено
+## Отличие от официальной сборки
 
 Во встроенном runtimeconfig приложения изменено значение:
 
@@ -46,7 +47,7 @@ invariant-режиме доступна только инвариантная к
 
 ## Установка
 
-1. Скачайте `win-x64-self-contained-fixed.zip` из раздела Releases.
+1. Скачайте `lastfm-scrobbler-windows-x64.zip` из раздела Releases.
 2. Распакуйте архив в любую папку.
 3. Запустите `lastfm-scrobbler.exe`.
 4. Откройте `File → Log in` и авторизуйте Last.fm в браузере.
@@ -127,10 +128,10 @@ Last.fm может быть недоступен из России. Прилож
 
 ## English summary
 
-Unofficial fixed build of
+Unofficial Windows build of
 [lastfm-scrobbler](https://github.com/HelpMeImInHell/lastfm-scrobbler) v1.0.1
-for Windows, made for scrobbling Yandex Music playback to Last.fm. The
-official self-contained build crashes with
+for scrobbling Yandex Music playback to Last.fm. The official self-contained
+build crashes with
 `CultureNotFoundException` (1033) when the keyboard input language changes,
 because it is published with `InvariantGlobalization=true`. This build flips
 the embedded runtimeconfig value to `false`; the file size is unchanged and
