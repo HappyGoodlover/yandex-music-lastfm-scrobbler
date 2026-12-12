@@ -11,7 +11,7 @@
 здесь отключён режим `InvariantGlobalization`, из-за которого приложение
 падало при смене раскладки клавиатуры.
 
-**Скачать:** [Releases](https://github.com/HappyGoodlover/lastfm-scrobbler-fixed/releases/latest)
+**Скачать:** [Releases](https://github.com/HappyGoodlover/yandex-music-lastfm-scrobbler/releases/latest)
 
 ![Last FM Scrobbler](docs/screenshot.png)
 
